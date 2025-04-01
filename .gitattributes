@@ -1,0 +1,22 @@
+# 文本自动识别
+* text=auto
+
+# C / H 源码在 Windows 工作区保持 CRLF（Keil 友好）
+*.c text eol=crlf
+*.h text eol=crlf
+*.s text eol=crlf
+*.md text eol=crlf
+
+# 二进制文件：禁止换行符转换
+*.lib binary
+*.a binary
+*.hex binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ico binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.epro binary
+*.epanm binary
