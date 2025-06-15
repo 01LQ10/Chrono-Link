@@ -1,0 +1,22 @@
+{
+    "editor.tabSize": 4,
+    "files.associations": {
+        "mybutton.h": "c",
+        "temt6000.h": "c",
+        "driver_aht20_read_test.h": "c",
+        "stdio.h": "c",
+        "mybutton_task.h": "c",
+        "multi_button.h": "c",
+        "ui.h": "c",
+        "sensordata.h": "c",
+        "autobright.h": "c",
+        "power.h": "c",
+        "main.h": "c",
+        "timedata.h": "c",
+        "driver_ds3231_basic.h": "c",
+        "driver_ds3231_readwrite_test.h": "c",
+        "driver_aht20_basic.h": "c",
+        "driver_bmp280_read_test.h": "c",
+        "driver_uc1604_basic.h": "c"
+    }
+}
